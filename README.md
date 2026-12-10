@@ -10,13 +10,14 @@ the people who will use them. I also like writing them up so that someone else c
   [netLabs!UG](https://netlabsug.org): OpenAirInterface base stations on software-defined radios, an Open5GS
   core on Kubernetes, voice, video and SMS over 5G, and a near-real-time RIC that reads telemetry from the cell.
   My research looks at how intelligent controllers can manage radio resources.
-- **AI for networks and for people.** Agents that help operate networks, assistants that reach people over
-  plain SMS, and small open models running on modest local hardware.
-- **Robotics.** Building and experimenting with robotic systems.
+- **Machine learning.** Learning-based control for wireless networks, agents that help operate networks,
+  assistants that reach people over plain SMS, and small open models running on modest local hardware.
+- **Robotics and cyber-physical systems.** Building and experimenting with systems where sensing, computation
+  and control meet the physical world.
 - **Teaching and community.** Hands-on networking labs for students, open documentation, and digital platforms
   for innovation hubs and the communities around them.
 
-Much of this, including the robotics and AI work, happens in private collaborations. What you see here is the
+Much of this, including the robotics, CPS and ML work, happens in private collaborations. What you see here is the
 part I can share openly.
 
 #### Open projects
