@@ -1,4 +1,4 @@
-### Hi, I'm Titus Edward K.
+### Hi, I'm Titus Edward Kaddumukasa.
 
 I'm an engineer committed to the research and development of solutions that drive communities forward and make
 technology accessible. I like building things end to end, from the radio and the hardware to the software and
