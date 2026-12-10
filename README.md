@@ -1,17 +1,31 @@
-### Titus Edward K.
+### Hi, I'm Titus Edward K.
 
-I build and run **private 5G Standalone networks with an Open RAN layer** at [netLabs!UG](https://netlabsug.org):
-OpenAirInterface base stations on software-defined radios, an Open5GS core on Kubernetes, an IMS for voice,
-video and SMS over 5G, and a near-real-time RIC reading E2 telemetry from the cell. I write up the build in
-detail so others can reproduce it.
+I'm an engineer committed to the research and development of solutions that drive communities forward and make
+technology accessible. I like building things end to end, from the radio and the hardware to the software and
+the people who will use them. I also like writing them up so that someone else can build them too.
 
-#### Projects
+#### What I work on
+
+- **Wireless networks and Open RAN.** I build and run private 5G Standalone networks at
+  [netLabs!UG](https://netlabsug.org): OpenAirInterface base stations on software-defined radios, an Open5GS
+  core on Kubernetes, voice, video and SMS over 5G, and a near-real-time RIC that reads telemetry from the cell.
+  My research looks at how intelligent controllers can manage radio resources.
+- **AI for networks and for people.** Agents that help operate networks, assistants that reach people over
+  plain SMS, and small open models running on modest local hardware.
+- **Robotics.** Building and experimenting with robotic systems.
+- **Teaching and community.** Hands-on networking labs for students, open documentation, and digital platforms
+  for innovation hubs and the communities around them.
+
+Much of this, including the robotics and AI work, happens in private collaborations. What you see here is the
+part I can share openly.
+
+#### Open projects
 
 - **[netlabs-open-ran](https://github.com/titusedwardk/netlabs-open-ran)**: a 13-chapter build manual, a 60-page
-  crash course and the companion kit for the whole testbed, from bare machines to phones making VoNR calls.
-- **[netlabs-sim-studio-oss](https://github.com/titusedwardk/netlabs-sim-studio-oss)**: a desktop app for reading
-  and programming test USIM/ISIM cards (identity, PLMN lists, keys, AKA test, SUCI, batch, core provisioning),
-  built on Osmocom pySim.
+  crash course and the companion kit for a complete 5G SA + Open RAN testbed, from bare machines to phones making
+  VoNR calls.
+- **[netlabs-sim-studio-oss](https://github.com/titusedwardk/netlabs-sim-studio-oss)**: a desktop app for
+  reading and programming test USIM/ISIM cards, built on Osmocom pySim.
 
 #### Teaching labs
 
@@ -22,7 +36,7 @@ detail so others can reproduce it.
 - [MikroTik configuration guide](https://titusedwardk.github.io/Mikrotik-conf/): WAN, VLANs, DHCP, wireless,
   firewall and SSH
 
-#### Tools I work with
+#### Tools I reach for
 
-OpenAirInterface · Open5GS · UERANSIM · Kamailio and PyHSS (IMS) · FlexRIC · Kubernetes and Helm ·
-Prometheus, Grafana and Loki · bladeRF SDRs · pySim · Python · Bash · Cisco IOS · MikroTik RouterOS
+OpenAirInterface · Open5GS · FlexRIC · Kubernetes and Helm · Prometheus and Grafana · software-defined radios ·
+Python · Bash · Django · Cisco IOS · MikroTik RouterOS
